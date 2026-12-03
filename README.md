@@ -1,5 +1,7 @@
 # VerifyTpmClear
 
+**English** | [繁體中文](README_zhTW.md)
+
 Read-only TPM 2.0 post-clear state verification utility for UEFI Shell and firmware validation labs.
 
 **Source version:** `1.0.2-basic` · **Report schema:** `1` · **Profile:** `BASIC_OWNER_STATE`
@@ -145,7 +147,8 @@ VerifyTpmClear/
   VerifyTpmPcr.inf   # EDK II application module definition
   VerifyTpmPcr.dsc   # EDK II platform/build configuration
   VerifyTpmPcr.efi   # Checked-in EFI executable
-  README.md
+  README.md         # English documentation
+  README_zhTW.md    # Traditional Chinese documentation
 ```
 
 ## Scope and limitations
