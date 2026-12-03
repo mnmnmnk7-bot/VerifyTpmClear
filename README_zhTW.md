@@ -92,7 +92,7 @@ VerifyTpmPcr.efi --sut-id SUT01 --run-id AFTER --output after.txt
 
 ## 報告輸出
 
-報告儲存在 EFI 執行檔載入來源磁碟區根目錄下的 `\\TPMReports\\`，不一定是 UEFI Shell 目前所在的磁碟區或目錄。
+報告儲存在 EFI 執行檔載入來源磁碟區根目錄下的 `\TPMReports\`，不一定是 UEFI Shell 目前所在的磁碟區或目錄。
 
 ```text
 TPMReports/
